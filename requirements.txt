@@ -1,0 +1,3 @@
+Flask
+gunicorn
+# अगर और libraries यूज़ करते हो (e.g., python-dotenv, requests, Flask-Mail) तो वे भी जोड़ो
